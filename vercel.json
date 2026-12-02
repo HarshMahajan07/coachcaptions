@@ -1,0 +1,23 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "captions.ananth.cloud" }],
+      "destination": "https://caption.ananth.cloud/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.captions.ananth.cloud" }],
+      "destination": "https://caption.ananth.cloud/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.caption.ananth.cloud" }],
+      "destination": "https://caption.ananth.cloud/:path*",
+      "permanent": true
+    }
+  ]
+}
