@@ -23,13 +23,14 @@ export function StudioHome() {
         </p>
 
         <div className="mt-6 rounded-3xl border border-violet-400/30 bg-violet-500/10 p-5">
-          <p className="text-sm font-semibold text-white">Try the offline proof — no upload, ever.</p>
+          <p className="text-sm font-semibold text-white">Runs in your browser — your video never uploads.</p>
           <p className="mt-1 text-sm leading-6 text-slate-300">
-            Open this page, wait for it to finish loading, then <span className="font-semibold text-white">turn off Wi-Fi / disconnect</span> and run a tool.
-            It still works because the video never leaves your device. No server, no watermark, no paywall for basic tools.
+            You need internet to open this page and download the speech model once. After that, captioning, compressing, cropping
+            and exporting run <span className="font-semibold text-white">on your device with no server upload or server compute</span>.
+            Your video never leaves your browser. No watermark, no paywall for basic tools.
           </p>
           <ul className="mt-3 flex flex-wrap gap-2 text-xs">
-            {["Works offline after load", "Tune off Wi-Fi proof", "No upload", "No watermark", "Free"].map((item) => (
+            {["No video upload", "No server compute", "Internet needed once to load", "No watermark", "Free"].map((item) => (
               <li key={item} className="rounded-full bg-white/10 px-3 py-1.5 text-slate-200">
                 {item}
               </li>

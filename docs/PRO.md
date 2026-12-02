@@ -3,12 +3,12 @@
 Date: 2026-12-03 · Method: Business Factory OS burndown
 
 ## What we do NOT do
-Do not compete head-on with Captions.ai ($29.99 Max, 20M creators) or CapCut (free + $19.99 Pro) on templates/speed/mobile. Wedge is privacy + offline + zero upload cost.
+Do not compete head-on with Captions.ai ($29.99 Max, 20M creators) or CapCut (free + $19.99 Pro) on templates/speed/mobile. Wedge is privacy + no-upload + zero server compute.
 
 ## Free (today)
 - 5 min / 250 MB per clip, burned-in MP4, SRT/VTT download (new)
 - All 37 tools free, no watermark
-- Offline after load, no upload
+- On-device processing (needs internet once to load page + speech model; then no upload, no server compute)
 
 ## Pro hypothesis
 - $49 lifetime OR $9/mo: longer clips (30 min), batch, custom looks, priority model (small/base boost), no 5-min cap
@@ -18,12 +18,12 @@ Do not compete head-on with Captions.ai ($29.99 Max, 20M creators) or CapCut (fr
 
 ## Fixes shipped this round
 1. `vercel.json` — captions. -> caption. redirect (add both domains to Vercel project)
-2. Home offline-proof banner ("turn off Wi-Fi")
+2. Home on-device banner (correct copy: needs internet to load; then no upload)
 3. SRT/VTT export in editor
 4. Time estimate before transcription (~0.55x duration)
 5. Trim-before-caption tip
 
 ## Marketing test (7 days, ~₹0 spend)
-- 3 Reddit/creator community posts with offline proof video
-- SEO tool pages already exist (/tools/*) — add "no upload / offline" to meta
+- 3 Reddit/creator community posts showing DevTools/Network tab with zero uploads
+- SEO tool pages already exist (/tools/*) — add "no upload / runs in browser" to meta
 - Success: 500 targeted visitors -> 20 emails -> 5 Pro intent signals. Else park as SEO asset.
