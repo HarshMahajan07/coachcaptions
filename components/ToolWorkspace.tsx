@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { SpeechTool } from "@/components/SpeechTool";
 import { StudioHeader } from "@/components/StudioHeader";
@@ -94,6 +95,9 @@ export function ToolWorkspace({ slug }: { slug: string }) {
           <p className="text-[11px] uppercase tracking-[0.16em] text-slate-500">{tool.category}</p>
           <h1 className="mt-2 text-3xl font-semibold tracking-tight">{tool.name}</h1>
           <p className="mt-2 text-sm leading-6 text-slate-400">{tool.summary}</p>
+          <p className="mt-2 text-xs text-violet-300">
+            Runs in your browser — no upload, no server compute.
+          </p>
           {tool.kind === "speech" ? <SpeechTool /> : <TranslateTool />}
         </main>
       </div>
@@ -134,6 +138,12 @@ export function ToolWorkspace({ slug }: { slug: string }) {
         <p className="text-[11px] uppercase tracking-[0.16em] text-slate-500">{tool.category}</p>
         <h1 className="mt-2 text-3xl font-semibold tracking-tight">{tool.name}</h1>
         <p className="mt-2 text-sm leading-6 text-slate-400">{tool.summary}</p>
+        <p className="mt-2 text-xs text-violet-300">
+          Runs in your browser after loading — no video upload, no server compute, no watermark.{" "}
+          <Link href="/editor" className="underline hover:text-white">
+            Open caption studio →
+          </Link>
+        </p>
 
         <FileDrop
           label={files.length ? files.map((file) => file.name).join(", ") : many ? "Choose files" : "Choose a file"}

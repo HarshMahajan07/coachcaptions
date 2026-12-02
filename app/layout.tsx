@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "CoachCaptions — on-device video studio",
     description: "Caption video without uploading it. Free, no watermark.",
   },

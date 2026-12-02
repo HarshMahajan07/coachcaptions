@@ -20,7 +20,7 @@ What it does: auto-captions (40+ languages incl. Hindi/Tamil/Telugu), compress, 
 
 Honest limits: captions are for clips up to 5 min. On-device Whisper is slower than cloud on old laptops — it shows a time estimate first so you don't close the tab.
 
-Feedback welcome: what tool should I add next? Try turning off Wi-Fi after load — it keeps working because nothing uploads.
+Feedback welcome: what tool should I add next? Everything runs in your browser after loading — open DevTools Network tab while captioning or compressing and nothing leaves your device.
 
 ## 2) Reddit — r/SideProject + r/InternetIsBeautiful (shorter)
 Title: I built a free caption tool that doesn't upload your video
